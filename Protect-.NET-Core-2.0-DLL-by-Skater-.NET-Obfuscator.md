@@ -16,9 +16,9 @@ In the Name text box, type "HelloWorld". Select the OK button.
 
  To cause the application to pause before it closes the console window, add the following code immediately after the call to the Console.WriteLine(String) method: 
 
-`Console.Write("Press any key to continue..."); 
+`Console.Write("Press any key to continue..."); `
 
- Console.ReadKey(true); `
+`Console.ReadKey(true);`
 
 This code prompts the user to press any key and then pauses the program until a key is pressed. You will get the following source code:
 ![](http://rustemsoft.com/images/NETCore3.png)
