@@ -1,4 +1,6 @@
 In this article, we will study an executable protected by Skater .NET Obfuscator. 
+.NET deobfuscate means deobfuscating of .net exe files, which were developed by visual studio. 
+
 Let’s start from decompiling the .NET file. It is a heavily obfuscated .NET executable and it could be more difficult to crack. The executable is written in .NET so we can decompile it using some of the popular tools made for this purpose (.NET Refractor, JustDecompile, etc).
 
 ![deobfuscate](http://rustemsoft.com/images/obf.png)
@@ -22,4 +24,3 @@ Please read how to [protect .NET String values by hiding them into machine code 
 **Conclusion**
 
 The current world of .NET deobfuscation does not have a lot of enlightened software tools. There are only few of them presented. The end result of deobfuscation should be simple, human-readable code that is logically equivalent to the original obfuscated source code. Skater obfuscation prevents from making the overall .NET source code much more readable and easier to comprehend. Skater persistently and successfully struggles with deobfuscation.
-
