@@ -45,7 +45,7 @@ So let’s concentrate on **WindowsFormsNETCore3.dll** assembly protection.
 Take a look what we got after the **WindowsFormsNETCore3.dll** .NET Core app decompilation:
 ![http://rustemsoft.com](http://rustemsoft.com/images/skaterNET30/NETCore3Decompile01.png)
 
-We can see the non-obfuscated "Hello .NET Core 3.0!" string in the decompiler's interface. Decompilation tools can decompile a .NET assembly directly back to a high-level language like C#, VB .NET, or C++. We are ready now to obfuscate the sample **WindowsFormsNETCore3.dll** .NET Core app by using Skater .NET Obfuscator. In Skater .NET Obfuscator open **WindowsFormsNETCore3** app.
+We can see the non-protected "Hello .NET Core 3.0!" string in the decompiler's interface. Decompilation tools can decompile a .NET assembly directly back to a high-level language like C#, VB .NET, or C++. We are ready now to obfuscate the sample **WindowsFormsNETCore3.dll** .NET Core app by using Skater .NET Obfuscator. In Skater .NET Obfuscator open **WindowsFormsNETCore3** app.
 
 ![http://rustemsoft.com](http://rustemsoft.com/images/skaterNET30/NETCore3SkaterOpen1.png)
 
