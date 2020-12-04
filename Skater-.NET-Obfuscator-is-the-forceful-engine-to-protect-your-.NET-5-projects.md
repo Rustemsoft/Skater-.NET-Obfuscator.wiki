@@ -29,5 +29,22 @@ Skater supports .NET 5 projects where the publish output is a DLL file (Framewor
 ![Create NET 5 project](http://rustemsoft.com/images/bult.gif) **Self-contained deployment.** Unlike FDD, a self-contained deployment (SCD) doesn't rely on the presence of shared components on the target system. All components, including both the .NET 5 libraries and the .NET 5 runtime, are included with the application and are isolated from other .NET 5 applications. SCDs include an executable (such as app.exe on Windows platforms for an application named app), which is a renamed version of the platform-specific .NET 5 host, and a .dll file (such as app.dll), which is the actual application.
 
 ![Create NET 5 project](http://rustemsoft.com/images/shar.gif) The .NET 5 WinForms app development is following the **Self-Contained Deployment** (SCD) concept.
+
 Let’s take a look at what the final binaries were compiled in the output folder of the **WindowsFormsApp** project.
+
+![Create NET 5 project](http://rustemsoft.com/images/skaterNET5/NET5-2.png)
+
+You can see two main assemblies presented inside the output folder:
+
+**WindowsFormsApp.exe**
+
+**WindowsFormsApp.dll**
+
+This pair of files represents the .NET 5 **Self-Contained Deployment** (SCD) concept.
+
+The final output for that Windows Forms app includes the **WindowsFormsApp.exe** executable, which is a renamed version of the platform-specific .NET 5 host, and the **WindowsFormsApp.dll** library file, which is the actual application. So, the **WindowsFormsApp.exe** executable is the app’s starter with necessary predefined .NET 5 utilities compiled inside the exe. Ideally the exe file is cross-platform executable. The executable is binary file compiled in machine codes. This file is cannot be decompiled and do not need to be obfuscated.
+
+Finally, let’s concentrate on **WindowsFormsApp.dll** assembly protection.
+
+Take a look what we got after the **WindowsFormsApp.dll** .NET 5 app decompilation:
 
