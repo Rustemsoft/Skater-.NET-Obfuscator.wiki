@@ -48,3 +48,22 @@ Finally, let’s concentrate on **WindowsFormsApp.dll** assembly protection.
 
 Take a look what we got after the **WindowsFormsApp.dll** .NET 5 app decompilation:
 
+![Create NET 5 project](http://rustemsoft.com/images/skaterNET5/NET5-3.png)
+
+We can see the non-obfuscated "Hello .NET 5!" string in the decompiler's interface. Decompilation tools can decompile a .NET assembly directly back to a high-level language like C#, VB .NET, or C++. We are ready now to obfuscate the sample **WindowsFormsApp.dll** .NET 5 app by using Skater .NET Obfuscator. In Skater .NET Obfuscator open **WindowsFormsApp** app.
+
+![Create NET 5 project](http://rustemsoft.com/images/skaterNET5/NET5-4.png)
+
+Skater immediately identifies the **WindowsFormsApp.dll** is .NET 5 assembly:
+
+![Create NET 5 project](http://rustemsoft.com/images/skaterNET5/NET5-5.png)
+
+Now you can adjust **WindowsFormsApp.dll** app obfuscation settings and run its protection process. After all, you need to check what the output of the Skater obfuscation and how **WindowsFormsApp.dll** app is protected. When you run the obfuscated app (run the **WindowsFormsApp.exe**) it produces the same result. Take a look what changed inside the simple program. We need to run the decompiler again against the new obfuscated dll and it will give us the following decompilation result:
+
+![Create NET 5 project](http://rustemsoft.com/images/skaterNET5/NET5-6.png)
+
+The "Hello .NET 5!" string has been allocated by Skater into a public variable then it was encrypted. We can pretty easily spot the encrypted string inside that decompiled script. Should this make it pretty obvious that our code is protected? Is it not simply too easy to decrypt the safe .NET 5 source code? Almost. An absolute hacker still can choose a password for the encrypted string and decompile it. 
+
+
+**Conclusion**
+No matter what we do, if our code is placed at the end-user's PC/Mac/Phone, it is not safe. As long as the code is placed at the end-user, all we can do is to make it as unwieldy as possible to get to the original source code, with any luck avoiding most hacker's deciphering attempts.
