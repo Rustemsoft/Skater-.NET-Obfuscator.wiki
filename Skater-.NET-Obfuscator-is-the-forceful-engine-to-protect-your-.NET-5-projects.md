@@ -66,4 +66,5 @@ The "Hello .NET 5!" string has been allocated by Skater into a public variable t
 
 
 **Conclusion**
+
 No matter what we do, if our code is placed at the end-user's PC/Mac/Phone, it is not safe. As long as the code is placed at the end-user, all we can do is to make it as unwieldy as possible to get to the original source code, with any luck avoiding most hacker's deciphering attempts.
