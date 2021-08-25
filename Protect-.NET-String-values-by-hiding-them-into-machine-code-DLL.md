@@ -1,11 +1,15 @@
 If you read the article it means we do not need to explain the importance of .NET source code protection. It means you know there are big amount of "whys" for why we must to secure .NET project’s source code. However code protection does not receive from obfuscation, but instead from writing secure code, there are a bunch of conditions where we are simply not able to distribute our source code for various "whys".
 
+
+***
 **NOTE:**
 Recently MindSystemm group has released a special tool called Skater.NetDeobfuscator 
 [url: https://github.com/MindSystemm/Skater.NetDeobfuscator]
 that takes advantage of vulnerabilities of the Skater .NET obfuscator.
 
 **Hiding encrypted .NET String values into machine code DLL has been redesigned. Since Skater ver9.7 the algorithm is more secure now.**
+
+***
 
 Let's talk about .NET String values presented in our source codes. Since Strings can provide useful clues for anyone trying to reverse-engineer our code it makes sense to protect .NET String values from spying eyes. It will not prevent an absolute hacker from deciphering the conversion and seeing your data. However, for example, an attacker trying to break a licensing routine would first focus attention on Strings having to do with licensing to locate the appropriate spot of code. Skater can make this more difficult by encrypting the strings in your .NET assembly. This is done by inserting a decryption routine into the assembly and calling the decryption code at runtime to return the original Strings.
 Although String values are still located inside obfuscated .NET assembly (dll or exe). Some of the modern decompilers have learned how to decipher the obfuscated Strings. They break the decryption routine and can show the String values presented in decompiled source code.
