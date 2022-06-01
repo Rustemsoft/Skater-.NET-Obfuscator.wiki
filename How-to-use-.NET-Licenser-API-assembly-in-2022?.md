@@ -4,7 +4,7 @@
 * Looking for easy real-time license management  
 * Need effective and simple software activation  
 
-	If you are developing software apps with the Microsoft .NET Core and .NET Framework, you need foremost methods to License and Protect your products. **.NET Licenser API** assembly is a software activation service that enables independent software vendors (ISVs) to adopt flexible licensing terms for their customers.
+	If you are developing software apps with the Microsoft .NET Framework and .NET 6, you need foremost methods to License and Protect your products. **.NET Licenser API** assembly is a software activation service that enables independent software vendors (ISVs) to adopt flexible licensing terms for their customers.
 
 .NET Licenser API assembly provides the interface required to implement software activation. .NET Licenser API assembly is composed of 2 components: 
 1. a web service that provides interface for controlling computer bound license key and 
@@ -21,5 +21,7 @@ From your application, the user enters the Order Number and Registration ID. You
 
 ![register](http://rustemsoft.com/SkaterDoc/register.jpg)
 
-Note that in your application, you should create an Activate License Dialog for the user to enter Order Number and Registration ID and activate it. Alternatively, you can use the **.NET Licenser API** sample project which provides an example how to create the dialog form for entering and processing the activation key.  
+Note that in your application, you should create an Activate License Dialog for the user to enter Order Number and Registration ID and activate it. Alternatively, you can use the **.NET Licenser API** sample project which provides an example how to create the dialog form for entering and processing the activation key. 
+
+[Learn about .NET Licenser API](http://skater.today) 
  
