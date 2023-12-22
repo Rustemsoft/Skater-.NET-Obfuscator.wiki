@@ -1,4 +1,4 @@
-.NET 8.0 is the next major release of .NET Core following 3.x. .NET 8.0 is the main implementation of .NET going forward and .NET Framework 4.x is still supported. .NET 8 assemblies are also need to be protected to hide source code from spying eyes.
+.NET 8.0 is the next major release of .NET Core following 7. .NET 8.0 is the main implementation of .NET going forward and .NET Framework 4.x is still supported. .NET 8 assemblies are also need to be protected to hide source code from spying eyes.
 
 ![Create NET 8 project](http://rustemsoft.com/images/dotNetCoreSkater.png)
 
@@ -10,7 +10,7 @@ WinForms is a User Interface framework for developing Windows desktop applicatio
 
 To test how Skater obfuscator helps to protect .NET 8 Windows Forms application, first we need to create new .NET 8 Windows Forms desktop project in Visual Studio. 
 
-To test how Skater Obfuscator protects WinForms .NET 8 assemblies open Visual Studio 2022 (or later) and create new Windows Forms .NET project. To run and create such projects your Visual Studio must be version 16.8.0 or later.
+To test how Skater Obfuscator protects WinForms .NET 8 assemblies open Visual Studio 2022 (or later) and create new Windows Forms .NET project. To run and create such projects your Visual Studio must be version 17.8.0 or later.
 
 ![Create NET 8 project](http://rustemsoft.com/images/skaterNET5/NET5-1.png)
 
