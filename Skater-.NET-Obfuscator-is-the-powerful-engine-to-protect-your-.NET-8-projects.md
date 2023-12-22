@@ -14,7 +14,7 @@ To test how Skater Obfuscator protects WinForms .NET 8 assemblies open Visual St
 
 ![Create NET 8 project](http://rustemsoft.com/images/skaterNET5/NET5-1.png)
 
-Let’s name the project as WindowsFormsApp. You can get the [attached project’s source code.](http://rustemsoft.com/images/skaterNET5/WindowsFormsApp.zip)
+Let’s name the project as WindowsFormsApp. You can get the [attached project’s source code.](http://smrtx.com/RS/WindowsFormsApp.zip)
 
 To further test Skater obfuscator functionality, we have added some dummy classes, methods, and properties into the Form1.cs. 
 
